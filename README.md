@@ -75,9 +75,10 @@ I build projects to **put my knowledge into practice**, and I use **GitHub to sh
 
 <p align="left">
   <img height="170"
-       src="https://github-stats-extended.vercel.app/api?username=Enzobaddini&show_icons=true&theme=tokyonight&commits_year=2026"/>
+       src="https://github-stats-extended.vercel.app/api?username=Enzobaddini&show_icons=true&theme=tokyonight&commits_year=2026&v=2"/>
   <img height="170"
-       src="https://github-stats-extended.vercel.app/api/top-langs/?username=Enzobaddini&layout=compact&theme=tokyonight"/>
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=Enzobaddini&layout=compact&theme=tokyonight&
+       v=2"/>
 </p>
 
 ---
